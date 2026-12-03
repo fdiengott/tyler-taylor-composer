@@ -18,12 +18,4 @@ images:
     alt: Tyler, listening to a violinist student rehearsing a score during a workshop.
     width: 360
     height: 240
-  - src: '../../assets/gallery2.jpg'
-    alt: Tyler, low-20s with mustache and short beard, looking directly into the camera, holding a french horn with a blue button up shirt and red cardigan standing in a blurry hallway at Eastman School of Music.
-    width: 360
-    height: 544
-  - src: '../../assets/gallery5.jpg'
-    alt: Tyler, in profile looking to the right, in his mid-20s, wearing a black v-neck shirt and a maroon cardigan, holding a french horn with his hand in the bell, smiling ebulliently.
-    width: 360
-    height: 540
 ---

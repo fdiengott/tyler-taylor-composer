@@ -6,7 +6,7 @@ import AutoImport from 'astro-auto-import';
 
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://example.com',
+    site: 'https://tylertaylorcomposer.com',
     integrations: [
         react(),
         sitemap(),

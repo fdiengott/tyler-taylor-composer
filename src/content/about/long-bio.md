@@ -6,7 +6,7 @@ image:
   alt: 'Closeup photograph of Tyler, taken by Matthew Washburn, smiling, wearing a gray cardigan over a maroon button up shirt, sitting on a bench in front of some foliage.'
 ---
 
-Tyler Taylor (1992) is a composer-performer and teaching artist from Louisville, KY. Much of his work is dedicated to creating abstract musical analogies for social-political happenings both present and past in large-scale symphonic works. Common among these pieces is a sense of contradiction – sometimes whimsical, sometimes alarming – that comes from the interaction of diverse musical layers.
+Tyler Taylor (1992) is a composer-performer and teaching artist from Louisville, KY. Described as possessing a “mastery of tone and timbre” (Daniel Bartholomew-Poyser) and as “original in concept and realization” (Edwin Outwater), his work explores creating abstract musical analogies for social-political happenings in large-scale symphonic works. Common among these pieces is a sense of contradiction – sometimes whimsical, sometimes alarming – that comes from the interaction of diverse musical layers.
 
 His recent honors include a three year appointment with The Cleveland Orchestra as the Daniel R. Lewis Composer Fellow (2025-28), a Virginia Center for the Creative Arts fellowship residency (2026), and the San Francisco Symphony Emerging Black Composer Award (2024). His work has also been recognized by a New Music USA Creator Fund Award (2024) for his flute concerto “Waves of Voices”, a Copland House Residency Award (2023), and an I-Park artist residency (2023).
 

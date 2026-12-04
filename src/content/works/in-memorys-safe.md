@@ -6,7 +6,7 @@ year: 2023
 commissioner: The Louisville Orchestra for the LO In Harmony Kentucky Tour with Lisa Bielawa as the soloist
 premiere: 7/4/23
 category: Orchestral
-instrementation: (3 [2 dbl. Alto t.], [3 = picc.], 3 [3 = EH], 3 [3 = bs. cl.], 3 [3 = contra] - 4, 3, 3 [3 = bs. tbn.], 1 - timp., 2 perc., hp., pno. - strings)
+instrumentation: 3 (2=Alto Fl., 3=Picc.), 2, 3(3=Bass. Cl.), 2 - 4, 2, 3 (3=Bass. Tbn.), 1 - Timp., 2 Perc., Harp, Piano - Soprano voice - Strings
 audio: https://soundcloud.com/locreatorscorps/tyler-taylor-in-memorys-safe-ii-lord-bateman-excerpt
 ---
 

@@ -5,7 +5,8 @@ duration: 16
 year: 2026
 commissioner: The Emerging Black Composers Project for the San Francisco Symphony
 category: Orchestral
-instrumentation: (2 dbl. alto fl., 3 dbl. picc.), 3(3=EH), 3(3=Bs. Cl.), 3(3=Contra), Ten. Sax, 4, 3(3 dbl. flugelhorn), 3 (3=Bs. Tbn.), 1, 4 Perc., Timp., Harp, Pno., Strings
+video: https://youtu.be/xTIO9KStBwg?si=yjjvc2JnagY5tSV5
+instrumentation: 3(2 dbl. alto fl., 3 dbl. picc.), 3(3=EH), 3(3=Bs. Cl.), 3(3=Contra), Ten. Sax, 4, 3(3 dbl. flugelhorn), 3 (3=Bs. Tbn.), 1, 4 Perc., Timp., Harp, Pno., Strings
 extraNotes:
   - 'Commissioned by the Emerging Black Composers Project, an initiative of the San Francisco Conservatory of Music and the San Francisco Symphony, and made possible through the support of Laurence and Michèle Corash.'
   - 'With special thanks to the Virginia Center for the Creative Arts for their generous fellowship residency that made completing this piece a possibility.'
